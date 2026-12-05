@@ -9,7 +9,7 @@ This is an [Expo](https://expo.dev) project is created with [`create-expo-app`](
    ```bash
    npm install
    ```
-
+ 
 2. Start the app
 
    ```bash
